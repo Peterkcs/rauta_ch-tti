@@ -1,0 +1,1590 @@
+{
+  "note": "Kaikki tuotteet, hinnat ja varastosaldot on keksitty tätä demoa varten. Ne eivät ole minkään oikean kaupan tietoja.",
+  "as_of": "2026-12-01",
+  "categories": [
+    {
+      "id": "kiinnitys",
+      "name": "Kiinnitystarvikkeet",
+      "stems": [
+        "kiinnit"
+      ],
+      "name_en": "Fasteners",
+      "stems_en": [
+        "fasten"
+      ]
+    },
+    {
+      "id": "tyokalut",
+      "name": "Työkalut",
+      "stems": [
+        "työkal"
+      ],
+      "name_en": "Tools",
+      "stems_en": [
+        "tool"
+      ]
+    },
+    {
+      "id": "puutavara",
+      "name": "Puutavara ja rakennusmateriaalit",
+      "stems": [
+        "puutavar",
+        "rakennusmat"
+      ],
+      "name_en": "Timber and building materials",
+      "stems_en": [
+        "building"
+      ]
+    },
+    {
+      "id": "maalit",
+      "name": "Maalit ja pintamateriaalit",
+      "stems": [
+        "pintamat"
+      ],
+      "name_en": "Paint and surfaces",
+      "stems_en": [
+        "surface"
+      ]
+    },
+    {
+      "id": "piha",
+      "name": "Piha ja puutarha",
+      "stems": [
+        "piha",
+        "puutarh"
+      ],
+      "name_en": "Garden",
+      "stems_en": [
+        "garden"
+      ]
+    },
+    {
+      "id": "sahko",
+      "name": "Sähkö ja valaisimet",
+      "stems": [
+        "sähkö",
+        "valaisim"
+      ],
+      "name_en": "Electrical and lighting",
+      "stems_en": [
+        "electric",
+        "lighting"
+      ]
+    },
+    {
+      "id": "lvi",
+      "name": "LVI, kylpyhuone ja sauna",
+      "stems": [
+        "lvi",
+        "kylpyhuon",
+        "sauna"
+      ],
+      "name_en": "Plumbing, bathroom and sauna",
+      "stems_en": [
+        "plumbing",
+        "bathroom",
+        "sauna"
+      ]
+    },
+    {
+      "id": "koti",
+      "name": "Koti ja säilytys",
+      "stems": [
+        "säilytys"
+      ],
+      "name_en": "Home and storage",
+      "stems_en": [
+        "storage"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "K001",
+      "name": "Terassiruuvi ruostumaton 5x60 mm (200 kpl)",
+      "cat": "kiinnitys",
+      "price": 24.9,
+      "unit": "rasia",
+      "stock": 40,
+      "stems": [
+        "terassiruuv",
+        "ruuv"
+      ],
+      "attrs": [
+        "ruostumat",
+        "ulko"
+      ],
+      "name_en": "Stainless decking screw 5x60 mm (200 pcs)",
+      "unit_en": "box",
+      "stems_en": [
+        "deckingscrew",
+        "screw"
+      ],
+      "attrs_en": [
+        "stainless",
+        "outdoor"
+      ],
+      "icon": "screw"
+    },
+    {
+      "id": "K002",
+      "name": "Puuruuvi 4x50 mm (500 kpl)",
+      "cat": "kiinnitys",
+      "price": 12.9,
+      "unit": "pkt",
+      "stock": 85,
+      "stems": [
+        "puuruuv",
+        "ruuv"
+      ],
+      "attrs": [],
+      "name_en": "Wood screw 4x50 mm (500 pcs)",
+      "unit_en": "pack",
+      "stems_en": [
+        "woodscrew",
+        "screw"
+      ],
+      "attrs_en": [],
+      "icon": "screw"
+    },
+    {
+      "id": "K003",
+      "name": "Rakennusruuvi 6x120 mm (100 kpl)",
+      "cat": "kiinnitys",
+      "price": 29.9,
+      "unit": "pkt",
+      "stock": 22,
+      "stems": [
+        "rakennusruuv",
+        "ruuv"
+      ],
+      "attrs": [],
+      "name_en": "Construction screw 6x120 mm (100 pcs)",
+      "unit_en": "pack",
+      "stems_en": [
+        "constructionscrew",
+        "screw"
+      ],
+      "attrs_en": [],
+      "icon": "screw"
+    },
+    {
+      "id": "K004",
+      "name": "Naula 75 mm, 1 kg",
+      "cat": "kiinnitys",
+      "price": 6.5,
+      "unit": "pkt",
+      "stock": 64,
+      "stems": [
+        "naul"
+      ],
+      "attrs": [],
+      "name_en": "Nail 75 mm, 1 kg",
+      "unit_en": "pack",
+      "stems_en": [
+        "nail"
+      ],
+      "attrs_en": [],
+      "icon": "nail"
+    },
+    {
+      "id": "K005",
+      "name": "Kipsiruuvi 3,5x35 mm (1000 kpl)",
+      "cat": "kiinnitys",
+      "price": 14.9,
+      "unit": "pkt",
+      "stock": 30,
+      "stems": [
+        "kipsiruuv",
+        "ruuv"
+      ],
+      "attrs": [],
+      "name_en": "Drywall screw 3.5x35 mm (1000 pcs)",
+      "unit_en": "pack",
+      "stems_en": [
+        "drywallscrew",
+        "screw"
+      ],
+      "attrs_en": [],
+      "icon": "screw"
+    },
+    {
+      "id": "K006",
+      "name": "Seinätulppa 6 mm (100 kpl)",
+      "cat": "kiinnitys",
+      "price": 9.9,
+      "unit": "pkt",
+      "stock": 0,
+      "stems": [
+        "seinätulp",
+        "tulp"
+      ],
+      "attrs": [],
+      "name_en": "Wall plug 6 mm (100 pcs)",
+      "unit_en": "pack",
+      "stems_en": [
+        "wallplug",
+        "anchor"
+      ],
+      "attrs_en": [],
+      "icon": "plug"
+    },
+    {
+      "id": "K007",
+      "name": "Kulmarauta 90° (10 kpl)",
+      "cat": "kiinnitys",
+      "price": 11.5,
+      "unit": "pkt",
+      "stock": 60,
+      "stems": [
+        "kulmarau"
+      ],
+      "attrs": [],
+      "name_en": "Corner bracket 90° (10 pcs)",
+      "unit_en": "pack",
+      "stems_en": [
+        "cornerbracket",
+        "bracket"
+      ],
+      "attrs_en": [],
+      "icon": "bracket"
+    },
+    {
+      "id": "T001",
+      "name": "Vasara 500 g, lasikuitukahva",
+      "cat": "tyokalut",
+      "price": 17.9,
+      "unit": "kpl",
+      "stock": 18,
+      "stems": [
+        "vasar"
+      ],
+      "attrs": [
+        "lasikuitu"
+      ],
+      "name_en": "Hammer 500 g, fiberglass handle",
+      "unit_en": "pc",
+      "stems_en": [
+        "hammer"
+      ],
+      "attrs_en": [
+        "fiberglass",
+        "fibreglass"
+      ],
+      "icon": "hammer"
+    },
+    {
+      "id": "T002",
+      "name": "Ruuvimeisselisarja 12 osaa",
+      "cat": "tyokalut",
+      "price": 14.9,
+      "unit": "kpl",
+      "stock": 25,
+      "stems": [
+        "ruuvimeisse",
+        "meisseli"
+      ],
+      "attrs": [],
+      "name_en": "Screwdriver set, 12 pcs",
+      "unit_en": "set",
+      "stems_en": [
+        "screwdriver"
+      ],
+      "attrs_en": [],
+      "icon": "screwdriver"
+    },
+    {
+      "id": "T003",
+      "name": "Akkuporakone 18 V, 2 akkua",
+      "cat": "tyokalut",
+      "price": 89.0,
+      "unit": "kpl",
+      "stock": 7,
+      "stems": [
+        "akkuporakon",
+        "porakon",
+        "akkuruuvinvän"
+      ],
+      "attrs": [
+        "akku"
+      ],
+      "name_en": "Cordless drill 18 V, 2 batteries",
+      "unit_en": "pc",
+      "stems_en": [
+        "cordlessdrill",
+        "drill"
+      ],
+      "attrs_en": [
+        "cordless"
+      ],
+      "icon": "drill"
+    },
+    {
+      "id": "T004",
+      "name": "Porasarja HSS 19 osaa",
+      "cat": "tyokalut",
+      "price": 15.9,
+      "unit": "kpl",
+      "stock": 34,
+      "stems": [
+        "porasarj",
+        "pora"
+      ],
+      "attrs": [],
+      "name_en": "Drill bit set HSS, 19 pcs",
+      "unit_en": "set",
+      "stems_en": [
+        "drillbit"
+      ],
+      "attrs_en": [],
+      "icon": "bits"
+    },
+    {
+      "id": "T005",
+      "name": "Mittanauha 5 m",
+      "cat": "tyokalut",
+      "price": 7.9,
+      "unit": "kpl",
+      "stock": 52,
+      "stems": [
+        "mittanau"
+      ],
+      "attrs": [],
+      "name_en": "Tape measure 5 m",
+      "unit_en": "pc",
+      "stems_en": [
+        "tapemeasure"
+      ],
+      "attrs_en": [],
+      "icon": "tapemeasure"
+    },
+    {
+      "id": "T006",
+      "name": "Vesivaaka 60 cm",
+      "cat": "tyokalut",
+      "price": 12.9,
+      "unit": "kpl",
+      "stock": 14,
+      "stems": [
+        "vesivaaka",
+        "vaaka"
+      ],
+      "attrs": [],
+      "name_en": "Spirit level 60 cm",
+      "unit_en": "pc",
+      "stems_en": [
+        "spiritlevel",
+        "level"
+      ],
+      "attrs_en": [],
+      "icon": "level"
+    },
+    {
+      "id": "T007",
+      "name": "Pyörösaha 1200 W, 190 mm",
+      "cat": "tyokalut",
+      "price": 119.0,
+      "unit": "kpl",
+      "stock": 3,
+      "stems": [
+        "pyörösah",
+        "sirkkel",
+        "saha"
+      ],
+      "attrs": [],
+      "name_en": "Circular saw 1200 W, 190 mm",
+      "unit_en": "pc",
+      "stems_en": [
+        "circularsaw",
+        "saw"
+      ],
+      "attrs_en": [],
+      "icon": "circsaw"
+    },
+    {
+      "id": "T008",
+      "name": "Käsisaha 500 mm",
+      "cat": "tyokalut",
+      "price": 12.5,
+      "unit": "kpl",
+      "stock": 16,
+      "stems": [
+        "käsisah",
+        "saha"
+      ],
+      "attrs": [],
+      "name_en": "Hand saw 500 mm",
+      "unit_en": "pc",
+      "stems_en": [
+        "handsaw",
+        "saw"
+      ],
+      "attrs_en": [],
+      "icon": "handsaw"
+    },
+    {
+      "id": "T009",
+      "name": "Työhanskat nahka, koko 10",
+      "cat": "tyokalut",
+      "price": 8.9,
+      "unit": "pari",
+      "stock": 40,
+      "stems": [
+        "työhans",
+        "hansk"
+      ],
+      "attrs": [
+        "nahka"
+      ],
+      "name_en": "Leather work gloves, size 10",
+      "unit_en": "pair",
+      "stems_en": [
+        "glove"
+      ],
+      "attrs_en": [
+        "leather"
+      ],
+      "icon": "gloves"
+    },
+    {
+      "id": "T010",
+      "name": "Suojalasit, kirkkaat",
+      "cat": "tyokalut",
+      "price": 4.9,
+      "unit": "kpl",
+      "stock": 70,
+      "stems": [
+        "suojalas"
+      ],
+      "attrs": [
+        "kirkka"
+      ],
+      "name_en": "Safety glasses, clear",
+      "unit_en": "pc",
+      "stems_en": [
+        "safetyglass",
+        "goggle",
+        "glasses"
+      ],
+      "attrs_en": [
+        "clear"
+      ],
+      "icon": "goggles"
+    },
+    {
+      "id": "T011",
+      "name": "Kuulosuojaimet",
+      "cat": "tyokalut",
+      "price": 16.9,
+      "unit": "kpl",
+      "stock": 12,
+      "stems": [
+        "kuulosuoj"
+      ],
+      "attrs": [],
+      "name_en": "Ear defenders",
+      "unit_en": "pc",
+      "stems_en": [
+        "earmuff"
+      ],
+      "attrs_en": [],
+      "icon": "earmuffs"
+    },
+    {
+      "id": "P001",
+      "name": "Sahatavara 45x95 mm, 3,0 m",
+      "cat": "puutavara",
+      "price": 9.9,
+      "unit": "kpl",
+      "stock": 120,
+      "stems": [
+        "sahatavar",
+        "runkopuu",
+        "runkotolp"
+      ],
+      "attrs": [],
+      "name_en": "Sawn timber 45x95 mm, 3.0 m",
+      "unit_en": "pc",
+      "stems_en": [
+        "sawntimber",
+        "timber",
+        "lumber"
+      ],
+      "attrs_en": [],
+      "icon": "beam"
+    },
+    {
+      "id": "P002",
+      "name": "Lauta 22x100 mm, 3,0 m",
+      "cat": "puutavara",
+      "price": 4.9,
+      "unit": "kpl",
+      "stock": 200,
+      "stems": [
+        "laut",
+        "laud"
+      ],
+      "attrs": [],
+      "name_en": "Board 22x100 mm, 3.0 m",
+      "unit_en": "pc",
+      "stems_en": [
+        "board",
+        "plank"
+      ],
+      "attrs_en": [],
+      "icon": "board"
+    },
+    {
+      "id": "P003",
+      "name": "Kipsilevy 13x900x2400 mm",
+      "cat": "puutavara",
+      "price": 8.9,
+      "unit": "kpl",
+      "stock": 80,
+      "stems": [
+        "kipsilev"
+      ],
+      "attrs": [],
+      "name_en": "Plasterboard 13x900x2400 mm",
+      "unit_en": "pc",
+      "stems_en": [
+        "plasterboard",
+        "drywall",
+        "gypsum"
+      ],
+      "attrs_en": [],
+      "icon": "plasterboard"
+    },
+    {
+      "id": "P004",
+      "name": "Vaneri 12 mm, 1220x2440 mm",
+      "cat": "puutavara",
+      "price": 39.9,
+      "unit": "kpl",
+      "stock": 15,
+      "stems": [
+        "vaner"
+      ],
+      "attrs": [],
+      "name_en": "Plywood 12 mm, 1220x2440 mm",
+      "unit_en": "pc",
+      "stems_en": [
+        "plywood"
+      ],
+      "attrs_en": [],
+      "icon": "plywood"
+    },
+    {
+      "id": "P005",
+      "name": "Terassilauta painekyllästetty 28x120 mm, 3,6 m",
+      "cat": "puutavara",
+      "price": 7.5,
+      "unit": "kpl",
+      "stock": 300,
+      "stems": [
+        "terassilaut",
+        "terassilaud"
+      ],
+      "attrs": [
+        "painekyll"
+      ],
+      "name_en": "Decking board, pressure-treated 28x120 mm, 3.6 m",
+      "unit_en": "pc",
+      "stems_en": [
+        "deckingboard",
+        "decking"
+      ],
+      "attrs_en": [
+        "pressure",
+        "treated"
+      ],
+      "icon": "decking"
+    },
+    {
+      "id": "P006",
+      "name": "Eristevilla 100 mm (5,5 m²)",
+      "cat": "puutavara",
+      "price": 21.9,
+      "unit": "pkt",
+      "stock": 25,
+      "stems": [
+        "eristevil",
+        "eristet",
+        "eriste"
+      ],
+      "attrs": [],
+      "name_en": "Insulation wool 100 mm (5.5 m²)",
+      "unit_en": "pack",
+      "stems_en": [
+        "insulation",
+        "mineralwool"
+      ],
+      "attrs_en": [],
+      "icon": "insulation"
+    },
+    {
+      "id": "P007",
+      "name": "Sementti 25 kg",
+      "cat": "puutavara",
+      "price": 8.5,
+      "unit": "säkki",
+      "stock": 14,
+      "stems": [
+        "sement"
+      ],
+      "attrs": [],
+      "name_en": "Cement 25 kg",
+      "unit_en": "bag",
+      "stems_en": [
+        "cement"
+      ],
+      "attrs_en": [],
+      "icon": "bag-cement"
+    },
+    {
+      "id": "M001",
+      "name": "Sisämaali valkoinen 9 l",
+      "cat": "maalit",
+      "price": 49.9,
+      "unit": "purkki",
+      "stock": 20,
+      "stems": [
+        "sisämaal",
+        "maal"
+      ],
+      "attrs": [
+        "valkoi"
+      ],
+      "name_en": "Interior paint white 9 l",
+      "unit_en": "can",
+      "stems_en": [
+        "interiorpaint",
+        "paint"
+      ],
+      "attrs_en": [
+        "white"
+      ],
+      "icon": "can-white"
+    },
+    {
+      "id": "M002",
+      "name": "Sisämaali valkoinen 2,7 l",
+      "cat": "maalit",
+      "price": 24.9,
+      "unit": "purkki",
+      "stock": 35,
+      "stems": [
+        "sisämaal",
+        "maal"
+      ],
+      "attrs": [
+        "valkoi"
+      ],
+      "name_en": "Interior paint white 2.7 l",
+      "unit_en": "can",
+      "stems_en": [
+        "interiorpaint",
+        "paint"
+      ],
+      "attrs_en": [
+        "white"
+      ],
+      "icon": "can-white"
+    },
+    {
+      "id": "M003",
+      "name": "Ulkomaali punamulta 9 l",
+      "cat": "maalit",
+      "price": 59.9,
+      "unit": "purkki",
+      "stock": 10,
+      "stems": [
+        "ulkomaal",
+        "punamult",
+        "maal"
+      ],
+      "attrs": [
+        "punai"
+      ],
+      "name_en": "Exterior paint red ochre 9 l",
+      "unit_en": "can",
+      "stems_en": [
+        "exteriorpaint",
+        "redochre",
+        "paint"
+      ],
+      "attrs_en": [
+        "red"
+      ],
+      "icon": "can-red"
+    },
+    {
+      "id": "M004",
+      "name": "Puunsuoja läpikuultava 2,7 l",
+      "cat": "maalit",
+      "price": 27.9,
+      "unit": "purkki",
+      "stock": 0,
+      "stems": [
+        "puunsuoj"
+      ],
+      "attrs": [
+        "läpikuul"
+      ],
+      "name_en": "Wood protector, translucent, 2.7 l",
+      "unit_en": "can",
+      "stems_en": [
+        "woodstain"
+      ],
+      "attrs_en": [
+        "translucent"
+      ],
+      "icon": "can-stain"
+    },
+    {
+      "id": "M005",
+      "name": "Maalaustelasarja 5 osaa",
+      "cat": "maalit",
+      "price": 12.9,
+      "unit": "kpl",
+      "stock": 28,
+      "stems": [
+        "maalaustel",
+        "telasarj",
+        "sivell"
+      ],
+      "attrs": [],
+      "name_en": "Paint roller set, 5 pcs",
+      "unit_en": "set",
+      "stems_en": [
+        "roller",
+        "brush"
+      ],
+      "attrs_en": [],
+      "icon": "roller"
+    },
+    {
+      "id": "M006",
+      "name": "Peittoteippi 25 mm, 50 m",
+      "cat": "maalit",
+      "price": 3.9,
+      "unit": "rulla",
+      "stock": 90,
+      "stems": [
+        "peittoteip",
+        "maalarinteip",
+        "teip"
+      ],
+      "attrs": [],
+      "name_en": "Masking tape 25 mm, 50 m",
+      "unit_en": "roll",
+      "stems_en": [
+        "maskingtape",
+        "tape"
+      ],
+      "attrs_en": [],
+      "icon": "tape-roll"
+    },
+    {
+      "id": "M007",
+      "name": "Laminaatti 8 mm (2,2 m²)",
+      "cat": "maalit",
+      "price": 18.9,
+      "unit": "pkt",
+      "stock": 40,
+      "stems": [
+        "laminaat",
+        "lattia"
+      ],
+      "attrs": [],
+      "name_en": "Laminate flooring 8 mm (2.2 m²)",
+      "unit_en": "pack",
+      "stems_en": [
+        "laminate",
+        "floor"
+      ],
+      "attrs_en": [],
+      "icon": "laminate"
+    },
+    {
+      "id": "G001",
+      "name": "Lapio, terävä, lasikuitukahva",
+      "cat": "piha",
+      "price": 19.9,
+      "unit": "kpl",
+      "stock": 15,
+      "stems": [
+        "lapio"
+      ],
+      "attrs": [
+        "lasikuitu"
+      ],
+      "name_en": "Shovel, pointed, fiberglass handle",
+      "unit_en": "pc",
+      "stems_en": [
+        "shovel",
+        "spade"
+      ],
+      "attrs_en": [
+        "fiberglass",
+        "fibreglass"
+      ],
+      "icon": "shovel"
+    },
+    {
+      "id": "G002",
+      "name": "Metalliharava",
+      "cat": "piha",
+      "price": 12.9,
+      "unit": "kpl",
+      "stock": 22,
+      "stems": [
+        "harav"
+      ],
+      "attrs": [],
+      "name_en": "Metal garden rake",
+      "unit_en": "pc",
+      "stems_en": [
+        "rake"
+      ],
+      "attrs_en": [],
+      "icon": "rake"
+    },
+    {
+      "id": "G003",
+      "name": "Akkuruohonleikkuri 36 V",
+      "cat": "piha",
+      "price": 249.0,
+      "unit": "kpl",
+      "stock": 4,
+      "stems": [
+        "ruohonleik"
+      ],
+      "attrs": [
+        "akku"
+      ],
+      "name_en": "Cordless lawn mower 36 V",
+      "unit_en": "pc",
+      "stems_en": [
+        "lawnmower",
+        "mower"
+      ],
+      "attrs_en": [
+        "cordless",
+        "battery"
+      ],
+      "icon": "mower"
+    },
+    {
+      "id": "G004",
+      "name": "Nurmikon lannoite 10 kg",
+      "cat": "piha",
+      "price": 24.9,
+      "unit": "säkki",
+      "stock": 18,
+      "stems": [
+        "lannoit"
+      ],
+      "attrs": [
+        "nurmik"
+      ],
+      "name_en": "Lawn fertilizer 10 kg",
+      "unit_en": "bag",
+      "stems_en": [
+        "fertiliz",
+        "fertilis"
+      ],
+      "attrs_en": [
+        "lawn"
+      ],
+      "icon": "bag-lawn"
+    },
+    {
+      "id": "G005",
+      "name": "Kottikärry 100 l",
+      "cat": "piha",
+      "price": 59.0,
+      "unit": "kpl",
+      "stock": 6,
+      "stems": [
+        "kottikärr",
+        "kärr"
+      ],
+      "attrs": [],
+      "name_en": "Wheelbarrow 100 l",
+      "unit_en": "pc",
+      "stems_en": [
+        "wheelbarrow",
+        "barrow"
+      ],
+      "attrs_en": [],
+      "icon": "wheelbarrow"
+    },
+    {
+      "id": "G006",
+      "name": "Puutarhaletku 25 m",
+      "cat": "piha",
+      "price": 29.9,
+      "unit": "kpl",
+      "stock": 11,
+      "stems": [
+        "puutarhalet",
+        "letk"
+      ],
+      "attrs": [],
+      "name_en": "Garden hose 25 m",
+      "unit_en": "pc",
+      "stems_en": [
+        "gardenhose",
+        "hose"
+      ],
+      "attrs_en": [],
+      "icon": "hose"
+    },
+    {
+      "id": "G007",
+      "name": "Pihakivi harmaa 200x100x60 mm",
+      "cat": "piha",
+      "price": 0.89,
+      "unit": "kpl",
+      "stock": 800,
+      "stems": [
+        "pihakiv",
+        "kiv"
+      ],
+      "attrs": [
+        "harmaa"
+      ],
+      "name_en": "Paving stone, grey, 200x100x60 mm",
+      "unit_en": "pc",
+      "stems_en": [
+        "pavingstone",
+        "paver",
+        "paving"
+      ],
+      "attrs_en": [
+        "grey",
+        "gray"
+      ],
+      "icon": "paver"
+    },
+    {
+      "id": "G008",
+      "name": "Multa 50 l",
+      "cat": "piha",
+      "price": 4.9,
+      "unit": "säkki",
+      "stock": 100,
+      "stems": [
+        "mult",
+        "mullan",
+        "mullat"
+      ],
+      "attrs": [],
+      "name_en": "Soil 50 l",
+      "unit_en": "bag",
+      "stems_en": [
+        "soil",
+        "compost",
+        "potting"
+      ],
+      "attrs_en": [],
+      "icon": "bag-soil"
+    },
+    {
+      "id": "S001",
+      "name": "Jatkojohto 5 m, 3 pistorasiaa",
+      "cat": "sahko",
+      "price": 12.9,
+      "unit": "kpl",
+      "stock": 33,
+      "stems": [
+        "jatkojoht",
+        "jatkojohd",
+        "joht"
+      ],
+      "attrs": [],
+      "name_en": "Extension cord 5 m, 3 sockets",
+      "unit_en": "pc",
+      "stems_en": [
+        "extensioncord",
+        "extension"
+      ],
+      "attrs_en": [],
+      "icon": "cord"
+    },
+    {
+      "id": "S002",
+      "name": "LED-lamppu E27 806 lm (3 kpl)",
+      "cat": "sahko",
+      "price": 8.9,
+      "unit": "pkt",
+      "stock": 70,
+      "stems": [
+        "led",
+        "lamp"
+      ],
+      "attrs": [
+        "e27"
+      ],
+      "name_en": "LED bulb E27 806 lm (3 pcs)",
+      "unit_en": "pack",
+      "stems_en": [
+        "bulb"
+      ],
+      "attrs_en": [
+        "e27"
+      ],
+      "icon": "bulb"
+    },
+    {
+      "id": "S003",
+      "name": "LED-valonheitin 20 W",
+      "cat": "sahko",
+      "price": 21.9,
+      "unit": "kpl",
+      "stock": 9,
+      "stems": [
+        "valonheit",
+        "led"
+      ],
+      "attrs": [],
+      "name_en": "LED floodlight 20 W",
+      "unit_en": "pc",
+      "stems_en": [
+        "floodlight",
+        "flood"
+      ],
+      "attrs_en": [],
+      "icon": "floodlight"
+    },
+    {
+      "id": "S004",
+      "name": "Asennusjohto MMJ 3x1,5 mm, 50 m",
+      "cat": "sahko",
+      "price": 59.9,
+      "unit": "rulla",
+      "stock": 5,
+      "stems": [
+        "asennusjoht",
+        "mmj",
+        "sähköjoht",
+        "joht",
+        "johd"
+      ],
+      "attrs": [],
+      "name_en": "Installation cable MMJ 3x1.5 mm, 50 m",
+      "unit_en": "reel",
+      "stems_en": [
+        "cable",
+        "=wire",
+        "mmj"
+      ],
+      "attrs_en": [],
+      "icon": "cable"
+    },
+    {
+      "id": "S005",
+      "name": "Valokatkaisija upotettava, valkoinen",
+      "cat": "sahko",
+      "price": 4.9,
+      "unit": "kpl",
+      "stock": 40,
+      "stems": [
+        "katkaisij",
+        "valokatk"
+      ],
+      "attrs": [
+        "valkoi"
+      ],
+      "name_en": "Light switch, flush-mounted, white",
+      "unit_en": "pc",
+      "stems_en": [
+        "lightswitch",
+        "switch"
+      ],
+      "attrs_en": [
+        "white",
+        "flush"
+      ],
+      "icon": "switch"
+    },
+    {
+      "id": "S006",
+      "name": "Paristo AA (8 kpl)",
+      "cat": "sahko",
+      "price": 7.9,
+      "unit": "pkt",
+      "stock": 60,
+      "stems": [
+        "parist"
+      ],
+      "attrs": [],
+      "name_en": "Batteries AA (8 pcs)",
+      "unit_en": "pack",
+      "stems_en": [
+        "batter"
+      ],
+      "attrs_en": [],
+      "icon": "battery"
+    },
+    {
+      "id": "L001",
+      "name": "Keittiöhana kromi",
+      "cat": "lvi",
+      "price": 49.9,
+      "unit": "kpl",
+      "stock": 6,
+      "stems": [
+        "keittiöhan",
+        "hana"
+      ],
+      "attrs": [
+        "kromi"
+      ],
+      "name_en": "Kitchen faucet, chrome",
+      "unit_en": "pc",
+      "stems_en": [
+        "faucet",
+        "=tap"
+      ],
+      "attrs_en": [
+        "chrome"
+      ],
+      "icon": "faucet"
+    },
+    {
+      "id": "L002",
+      "name": "Suihkusetti kromi",
+      "cat": "lvi",
+      "price": 29.9,
+      "unit": "kpl",
+      "stock": 8,
+      "stems": [
+        "suihkuset",
+        "suihk"
+      ],
+      "attrs": [
+        "kromi"
+      ],
+      "name_en": "Shower set, chrome",
+      "unit_en": "pc",
+      "stems_en": [
+        "shower"
+      ],
+      "attrs_en": [
+        "chrome"
+      ],
+      "icon": "shower"
+    },
+    {
+      "id": "L003",
+      "name": "Silikoni kylpyhuone valkoinen 310 ml",
+      "cat": "lvi",
+      "price": 6.9,
+      "unit": "putki",
+      "stock": 60,
+      "stems": [
+        "silikon",
+        "tiivistemass"
+      ],
+      "attrs": [
+        "valkoi"
+      ],
+      "name_en": "Bathroom silicone, white, 310 ml",
+      "unit_en": "tube",
+      "stems_en": [
+        "silicone",
+        "sealant"
+      ],
+      "attrs_en": [
+        "white"
+      ],
+      "icon": "silicone"
+    },
+    {
+      "id": "L004",
+      "name": "Teflonteippi 12 m",
+      "cat": "lvi",
+      "price": 1.9,
+      "unit": "rulla",
+      "stock": 80,
+      "stems": [
+        "teflonteip",
+        "putkiteip",
+        "teip"
+      ],
+      "attrs": [],
+      "name_en": "PTFE tape 12 m",
+      "unit_en": "roll",
+      "stems_en": [
+        "ptfe",
+        "teflon",
+        "tape"
+      ],
+      "attrs_en": [],
+      "icon": "tape-ptfe"
+    },
+    {
+      "id": "L005",
+      "name": "Sähkökiuas 6 kW",
+      "cat": "lvi",
+      "price": 289.0,
+      "unit": "kpl",
+      "stock": 0,
+      "order_only": true,
+      "order_days": "5–7 arkipäivää",
+      "stems": [
+        "kiua",
+        "kiuk"
+      ],
+      "attrs": [],
+      "name_en": "Electric sauna heater 6 kW",
+      "unit_en": "pc",
+      "stems_en": [
+        "saunaheater",
+        "heater"
+      ],
+      "attrs_en": [],
+      "icon": "heater",
+      "order_days_en": "5–7 working days"
+    },
+    {
+      "id": "L006",
+      "name": "Saunapaneeli kuusi 14x95 mm, 2,4 m",
+      "cat": "lvi",
+      "price": 6.9,
+      "unit": "kpl",
+      "stock": 100,
+      "stems": [
+        "saunapanee",
+        "panee"
+      ],
+      "attrs": [
+        "kuus"
+      ],
+      "name_en": "Sauna panel, spruce, 14x95 mm, 2.4 m",
+      "unit_en": "pc",
+      "stems_en": [
+        "saunapanel",
+        "panel"
+      ],
+      "attrs_en": [
+        "spruce"
+      ],
+      "icon": "panel"
+    },
+    {
+      "id": "H001",
+      "name": "Säilytyslaatikko 60 l",
+      "cat": "koti",
+      "price": 11.9,
+      "unit": "kpl",
+      "stock": 30,
+      "stems": [
+        "säilytyslaat",
+        "laatik"
+      ],
+      "attrs": [],
+      "name_en": "Storage box 60 l",
+      "unit_en": "pc",
+      "stems_en": [
+        "storagebox",
+        "=bin"
+      ],
+      "attrs_en": [],
+      "icon": "box"
+    },
+    {
+      "id": "H002",
+      "name": "Teräshylly 5 hyllyä",
+      "cat": "koti",
+      "price": 39.9,
+      "unit": "kpl",
+      "stock": 7,
+      "stems": [
+        "teräshyl",
+        "hyll"
+      ],
+      "attrs": [],
+      "name_en": "Steel shelf unit, 5 shelves",
+      "unit_en": "pc",
+      "stems_en": [
+        "shelf",
+        "shelve",
+        "shelving",
+        "=rack"
+      ],
+      "attrs_en": [],
+      "icon": "shelf"
+    },
+    {
+      "id": "H003",
+      "name": "Taulukoukku (20 kpl)",
+      "cat": "koti",
+      "price": 3.9,
+      "unit": "pkt",
+      "stock": 55,
+      "stems": [
+        "taulukouk",
+        "kouk"
+      ],
+      "attrs": [],
+      "name_en": "Picture hooks (20 pcs)",
+      "unit_en": "pack",
+      "stems_en": [
+        "picturehook",
+        "hook"
+      ],
+      "attrs_en": [],
+      "icon": "hooks"
+    }
+  ],
+  "phrases_en": [
+    [
+      "decking screw",
+      "deckingscrew"
+    ],
+    [
+      "wood screw",
+      "woodscrew"
+    ],
+    [
+      "construction screw",
+      "constructionscrew"
+    ],
+    [
+      "drywall screw",
+      "drywallscrew"
+    ],
+    [
+      "plasterboard screw",
+      "drywallscrew"
+    ],
+    [
+      "wall plug",
+      "wallplug"
+    ],
+    [
+      "corner bracket",
+      "cornerbracket"
+    ],
+    [
+      "angle bracket",
+      "cornerbracket"
+    ],
+    [
+      "drill bit",
+      "drillbit"
+    ],
+    [
+      "cordless drill",
+      "cordlessdrill"
+    ],
+    [
+      "battery drill",
+      "cordlessdrill"
+    ],
+    [
+      "power drill",
+      "cordlessdrill"
+    ],
+    [
+      "drill driver",
+      "cordlessdrill"
+    ],
+    [
+      "tape measure",
+      "tapemeasure"
+    ],
+    [
+      "measuring tape",
+      "tapemeasure"
+    ],
+    [
+      "spirit level",
+      "spiritlevel"
+    ],
+    [
+      "circular saw",
+      "circularsaw"
+    ],
+    [
+      "hand saw",
+      "handsaw"
+    ],
+    [
+      "safety glasses",
+      "safetyglasses"
+    ],
+    [
+      "safety goggles",
+      "safetyglasses"
+    ],
+    [
+      "ear defenders",
+      "earmuffs"
+    ],
+    [
+      "ear defender",
+      "earmuffs"
+    ],
+    [
+      "ear muffs",
+      "earmuffs"
+    ],
+    [
+      "ear protection",
+      "earmuffs"
+    ],
+    [
+      "hearing protection",
+      "earmuffs"
+    ],
+    [
+      "sawn timber",
+      "sawntimber"
+    ],
+    [
+      "decking board",
+      "deckingboard"
+    ],
+    [
+      "mineral wool",
+      "mineralwool"
+    ],
+    [
+      "interior paint",
+      "interiorpaint"
+    ],
+    [
+      "indoor paint",
+      "interiorpaint"
+    ],
+    [
+      "wall paint",
+      "interiorpaint"
+    ],
+    [
+      "exterior paint",
+      "exteriorpaint"
+    ],
+    [
+      "outdoor paint",
+      "exteriorpaint"
+    ],
+    [
+      "red ochre",
+      "redochre"
+    ],
+    [
+      "wood protector",
+      "woodstain"
+    ],
+    [
+      "wood stain",
+      "woodstain"
+    ],
+    [
+      "wood preservative",
+      "woodstain"
+    ],
+    [
+      "masking tape",
+      "maskingtape"
+    ],
+    [
+      "painter's tape",
+      "maskingtape"
+    ],
+    [
+      "painters tape",
+      "maskingtape"
+    ],
+    [
+      "paint roller",
+      "roller"
+    ],
+    [
+      "lawn mower",
+      "lawnmower"
+    ],
+    [
+      "garden hose",
+      "gardenhose"
+    ],
+    [
+      "paving stone",
+      "pavingstone"
+    ],
+    [
+      "extension cord",
+      "extensioncord"
+    ],
+    [
+      "extension lead",
+      "extensioncord"
+    ],
+    [
+      "light bulb",
+      "bulb"
+    ],
+    [
+      "light switch",
+      "lightswitch"
+    ],
+    [
+      "mixer tap",
+      "faucet"
+    ],
+    [
+      "kitchen tap",
+      "faucet"
+    ],
+    [
+      "kitchen faucet",
+      "faucet"
+    ],
+    [
+      "plumber's tape",
+      "ptfe"
+    ],
+    [
+      "plumbers tape",
+      "ptfe"
+    ],
+    [
+      "thread tape",
+      "ptfe"
+    ],
+    [
+      "teflon tape",
+      "ptfe"
+    ],
+    [
+      "sauna heater",
+      "saunaheater"
+    ],
+    [
+      "sauna stove",
+      "saunaheater"
+    ],
+    [
+      "sauna panel",
+      "saunapanel"
+    ],
+    [
+      "storage box",
+      "storagebox"
+    ],
+    [
+      "storage bin",
+      "storagebox"
+    ],
+    [
+      "picture hook",
+      "picturehook"
+    ]
+  ]
+}

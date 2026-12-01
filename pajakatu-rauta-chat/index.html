@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pajakatu Rauta: chat ja ostoskori (konseptidemo)</title>
+  <meta name="description" content="Konseptidemo: rautakaupan chat-avustaja, joka hakee tuotteita, vie ne ostoskoriin ja vastaa yleisimpiin kysymyksiin. Kaikki data on keksittyä.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#msg" data-i18n="skip">Siirry viestikenttään</a>
+
+  <header class="top">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">PR</span>
+      <span class="name">Pajakatu Rauta</span>
+    </div>
+    <p class="badge"><strong data-i18n="badgeStrong">Konseptidemo.</strong> <span data-i18n="badgeText">Tuotteet, hinnat ja käytännöt on keksitty. Ei yhteyttä oikeaan kauppaan.</span></p>
+    <div class="lang" role="group" data-i18n-attr="aria-label:langLabel" aria-label="Kieli / Language">
+      <button type="button" class="langbtn" id="langFi" lang="fi" aria-pressed="true">FI</button>
+      <button type="button" class="langbtn" id="langEn" lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <div class="tabs" role="group" data-i18n-attr="aria-label:viewLabel" aria-label="Näkymä">
+    <button type="button" class="tab" id="tabChat" aria-pressed="true" data-i18n="tabChat">Chatti</button>
+    <button type="button" class="tab" id="tabCart" aria-pressed="false"><span data-i18n="tabCart">Ostoskori</span> <span class="count" id="tabCount">0</span></button>
+  </div>
+
+  <main class="app" id="app" data-view="chat">
+    <section class="chat" data-i18n-attr="aria-label:chatLabel" aria-label="Chat">
+      <div class="log" id="log" role="log" aria-live="polite" aria-relevant="additions"></div>
+      <div class="quick" id="quick" data-i18n-attr="aria-label:quickLabel" aria-label="Ehdotuksia"></div>
+      <form class="composer" id="composer" autocomplete="off">
+        <label class="sr" for="msg" data-i18n="composerLabel">Kirjoita viesti</label>
+        <input id="msg" name="msg" type="text" maxlength="400" enterkeyhint="send" data-i18n-attr="placeholder:placeholder" placeholder="Esim. laita 2 terassiruuvia koriin">
+        <button type="submit" class="send" data-i18n="send">Lähetä</button>
+      </form>
+    </section>
+
+    <aside class="cart" aria-labelledby="cartTitle">
+      <div class="cart-head">
+        <h2 id="cartTitle" data-i18n="cartTitle">Ostoskori</h2>
+        <button type="button" class="link" id="reset" data-i18n="reset">Aloita alusta</button>
+      </div>
+      <p class="empty" id="cartEmpty" data-i18n="cartEmpty">Kori on tyhjä. Pyydä chatissa tuotetta koriin.</p>
+      <ul class="lines" id="cartLines"></ul>
+      <div class="note" id="cartNote" hidden></div>
+      <dl class="total" id="cartTotal" hidden>
+        <dt data-i18n="total">Yhteensä</dt>
+        <dd id="cartSum">0,00 €</dd>
+      </dl>
+      <button type="button" class="checkout" id="checkout" disabled aria-describedby="checkoutHint" data-i18n="checkout">Siirry kassalle</button>
+      <p class="fine" id="checkoutHint" data-i18n="checkoutHint">Kassaa ja maksua ei ole toteutettu. Hinnat sisältävät arvonlisäveron. Kori on vain tämän välilehden muistissa.</p>
+    </aside>
+  </main>
+
+  <footer class="foot">
+    <p data-i18n="foot">Chat toimii sääntöpohjaisesti ilman tekoälymallia. Korin muutokset tekee koodi, ei kielimalli. Kuvitukset on piirretty tätä demoa varten. Lisää README.md:ssä.</p>
+  </footer>
+
+  <div class="sr" id="live" aria-live="polite"></div>
+
+  <script src="illustrations.js"></script>
+  <script src="engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

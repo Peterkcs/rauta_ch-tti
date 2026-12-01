@@ -1,0 +1,192 @@
+{
+  "note": "Kaupan käytännöt on keksitty demoa varten. Ne eivät kuvaa mitään oikeaa kauppaa.",
+  "entries": [
+    {
+      "id": "nouto",
+      "keys": [
+        "nout",
+        "noud",
+        "noutopist",
+        "click"
+      ],
+      "answer": "Nouto myymälästä on ilmainen. Kun tilauksen tuotteet ovat hyllyssä valitussa myymälässä, tilaus on noudettavissa noin 2 tunnin kuluessa ja saat ilmoituksen, kun se on valmis. Tilaustuotteet saapuvat myymälään 5–7 arkipäivässä.",
+      "keys_en": [
+        "pickup",
+        "pick up",
+        "collect",
+        "click and collect",
+        "click&collect"
+      ],
+      "answer_en": "Pickup from the store is free. Once the items in your order are on the shelf at the chosen store, the order is ready for collection in about 2 hours and you get a notice when it is ready. Order-only items arrive at the store in 5–7 working days."
+    },
+    {
+      "id": "toimitus",
+      "keys": [
+        "toimit",
+        "kuljet",
+        "rahti",
+        "kotiinkulj",
+        "kotiintoim",
+        "lähetys"
+      ],
+      "answer": "Hyllytuotteet toimitetaan kotiin 1–3 arkipäivässä. Tilaustuotteiden toimitusaika on 5–7 arkipäivää myymälään, ja kotiinkuljetus lisää siihen 1–2 arkipäivää. Kuljetuksen hinta näkyy kassalla. Tarkka toimituspäivä vahvistetaan vasta tilauksen jälkeen.",
+      "keys_en": [
+        "deliver",
+        "shipping",
+        "shipped",
+        "freight",
+        "courier"
+      ],
+      "answer_en": "Shelf items are delivered to your home in 1–3 working days. Order-only items take 5–7 working days to reach the store, and home delivery adds 1–2 working days. The delivery price is shown at checkout. The exact delivery date is confirmed only after the order is placed."
+    },
+    {
+      "id": "maksu",
+      "keys": [
+        "maksutap",
+        "maksutav",
+        "lasku",
+        "kortti",
+        "mobiilimaks",
+        "osamaks",
+        "maksuaik"
+      ],
+      "answer": "Kassalla voi maksaa kortilla tai mobiilimaksulla. Laskulla maksaessa maksuaikaa on 10 päivää. Chatissa ei koskaan pyydetä tai vastaanoteta korttitietoja tai henkilötunnusta.",
+      "keys_en": [
+        "payment",
+        "payments",
+        "invoice",
+        "card",
+        "mobilepay",
+        "instalment",
+        "installment",
+        "pay"
+      ],
+      "answer_en": "At checkout you can pay by card or mobile payment. If you pay by invoice, the payment term is 10 days. This chat never asks for or receives card details or personal ID numbers."
+    },
+    {
+      "id": "palautus",
+      "keys": [
+        "palaut",
+        "vaihto",
+        "vaihda",
+        "vaihtaa",
+        "peruut",
+        "peruu",
+        "perua",
+        "kuitti"
+      ],
+      "answer": "Käyttämättömän tuotteen voi palauttaa 14 päivän kuluessa alkuperäispakkauksessa ja kuitin kanssa. Täytä palautuslomake kaupan sivulla. Poikkeustilanteet ja reklamaatiot käsittelee asiakaspalvelun henkilö.",
+      "keys_en": [
+        "return",
+        "refund",
+        "exchange",
+        "cancel",
+        "receipt"
+      ],
+      "answer_en": "An unused item can be returned within 14 days in its original packaging with the receipt. Fill in the return form on the store's website. Exceptions and complaints are handled by a customer service representative."
+    },
+    {
+      "id": "aukiolo",
+      "keys": [
+        "aukiol",
+        "auki",
+        "avoin",
+        "avoinna",
+        "sulk",
+        "aukea",
+        "avaa",
+        "kello"
+      ],
+      "answer": "Myymälä on auki ma–pe 7–20, la 8–17 ja su 10–16. Pyhäpäivien aukioloaikoja tämä demo ei tiedä, ne kysytään asiakaspalvelusta.",
+      "keys_en": [
+        "opening",
+        "open",
+        "hours",
+        "closes",
+        "closing",
+        "closed"
+      ],
+      "answer_en": "The store is open Mon–Fri 7–20, Sat 8–17 and Sun 10–16. This demo does not know holiday opening hours, so ask customer service."
+    },
+    {
+      "id": "kori",
+      "keys": [
+        "miten käy",
+        "kuinka käy",
+        "käytän",
+        "ostoskorin",
+        "ohje"
+      ],
+      "answer": "Kirjoita esimerkiksi ”laita 2 terassiruuvia koriin”. Jos vaihtoehtoja on useita, näytän ne ja sinä valitset. Jokaisen lisäyksen voi kumota, ja korin rivejä voi muokata oikealta.",
+      "keys_en": [
+        "how do i add",
+        "how to add",
+        "how does the cart",
+        "cart work",
+        "how does this work"
+      ],
+      "answer_en": "Write for example “add 2 decking screws to the cart”. If there are several options, I show them and you choose. Every addition can be undone, and you can edit the lines in the cart."
+    },
+    {
+      "id": "botti",
+      "keys": [
+        "botti",
+        "tekoäly",
+        "tekoäl",
+        "ihminen",
+        "oletko",
+        "kuka olet",
+        "kenen kanssa"
+      ],
+      "answer": "Olen konseptidemon sääntöpohjainen avustaja. En ole tekoälymalli enkä kaupan työntekijä. Tuotteet, hinnat ja käytännöt on keksitty.",
+      "keys_en": [
+        "bot",
+        "robot",
+        "chatbot",
+        "are you human",
+        "are you ai",
+        "are you real",
+        "who are you",
+        "artificial"
+      ],
+      "answer_en": "I am a rule-based assistant in a concept demo. I am not an AI model and not a store employee. The products, prices and policies are invented."
+    },
+    {
+      "id": "tietosuoja",
+      "keys": [
+        "tietosuoj",
+        "tallenn",
+        "eväste",
+        "henkilötied",
+        "yksityisyy"
+      ],
+      "answer": "Demo ei lähetä mitään palvelimelle. Kori on vain selaimesi muistissa ja katoaa, kun suljet välilehden.",
+      "keys_en": [
+        "privacy",
+        "gdpr",
+        "cookie",
+        "cookies",
+        "personal data",
+        "data protection"
+      ],
+      "answer_en": "This demo sends nothing to a server. The cart lives only in your browser's memory and disappears when you close the tab."
+    },
+    {
+      "id": "apu",
+      "keys": [
+        "apua",
+        "osaat",
+        "mitä voit",
+        "mitä pystyt"
+      ],
+      "answer": "Etsin tuotteita ja vien ne ostoskoriin, näytän korin sisällön ja vastaan nouto-, toimitus-, maksu-, palautus- ja aukiolokysymyksiin. Reklamaatiot, hintaneuvottelut ja tuotteiden käyttöneuvonta kuuluvat kaupan henkilökunnalle.",
+      "keys_en": [
+        "what can you",
+        "help",
+        "what do you do",
+        "what can i ask"
+      ],
+      "answer_en": "I search for products and put them in the cart, show the cart, and answer questions about pickup, delivery, payment, returns and opening hours. Complaints, price negotiation and usage advice belong to the store staff."
+    }
+  ]
+}
